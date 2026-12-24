@@ -1,80 +1,30 @@
-#### COPD Risk Factors in Nepal: Machine Learning Prediction Model
+# COPD Risk Factors in Nepal — Exploratory Machine Learning
 
-This repository focuses on predicting Chronic Obstructive Pulmonary Disease (COPD) diagnosis in Nepal using a machine learning model. The project leverages patient data and various risk factors for early identification, potentially aiding in timely intervention and management of COPD in Nepal.
+An educational research-oriented project exploring classification models for chronic obstructive pulmonary disease (COPD) with a Nepal-focused dataset. It includes a data exploration/training notebook, serialized classifiers and a Flask demonstration application.
 
-Data Source and Structure:
+**Research demonstration only. Not clinically validated and not intended for diagnosis, treatment or medical decision-making.**
 
-•	Sources: 
-The data was obtained from a variety of online sources including research articles, social media, the Ministry of Health and Population of Nepal, and health-related sites such as Open Data Nepal.
+## Project structure
 
-•	Features:
+| Path | Role |
+| --- | --- |
+| [Final_Project_COPD_NEPAL.ipynb](Final_Project_COPD_NEPAL.ipynb) | Data exploration and modeling notebook |
+| `COPD_Data_Nepal.csv` | Existing analysis dataset; provenance and privacy require review |
+| [app.py](app.py) | Flask demonstration application |
+| [templates/](templates/) | Application templates |
+| `*.pkl` | Existing serialized model and encoder artifacts |
+| [requirements.txt](requirements.txt) | Python dependency list |
 
-o	Demographics: Age, Gender
+## Observed approach
 
-o	Lifestyle factors: Smoking Status, Biomass Fuel Exposure, Occupational Exposure
+The prior project documentation describes demographic, lifestyle, history and environmental inputs and a binary classification target. Multiple classifier artifacts are present, including logistic regression, decision tree and random forest files. The earlier README did not supply verified numeric performance metrics.
 
-o	Medical history: Family History of COPD, Respiratory Infections in Childhood
+## Reproducibility and research limitations
 
-o	Health indicators: BMI
+- Confirm the original dataset sources, consent, permitted use, de-identification and ownership before processing or redistribution.
+- Inspect the notebook's data split, preprocessing, evaluation and potential leakage before interpreting results.
+- Do not load untrusted pickle artifacts. Create a clean virtual environment rather than reusing the committed environment folders.
+- The Flask source uses debug mode; do not expose it publicly.
+- Any clinical use would require independent validation and appropriate ethical, privacy and regulatory review.
 
-o	Environmental factors: Location, Air Pollution Level
-
-o	Target variable: COPD Diagnosis (binary: 0 = No COPD, 1 = COPD)
-
-No missing values were present, and categorical features were encoded for model training.
-
-Model and Performance:
-
-•	A Logistic Regression model was used to predict COPD diagnosis.
-
-•	Performance metrics:
-
-Accuracy: 
-o	Precision: 
-
-o	Recall: 
-
-o	F1-Score: 
-
-The results demonstrate strong predictive performance, suggesting the chosen features are effective for identifying individuals at risk of COPD in Nepal.
-
-
-Project Structure:
-•	COPD_Data_Nepal.csv: Dataset for analysis.
-
-•	Final_Project_COPD_NEPAL.ipynb: Contains data exploration, preprocessing, and model training.
-
-•	requirements.txt: Python package dependencies.
-
-•	README.md: Overview of the project.
-
-How to Run:
-
-1.	Clone the repository.
-   
-2.	Install required packages: pip install -r requirements.txt.
-   
-3.	Run the Jupyter Notebook: COPD_Prediction_Notebook.ipynb.
-   
-Potential Impact:
-
-This project can assist in the early identification and management of COPD in Nepal, improving patient outcomes and reducing disease burden. The model could be integrated into healthcare systems for risk assessment and guiding interventions.
-
-Future Work:
-
-•	Explore other machine learning algorithms and feature engineering techniques.
-
-•	Validate the model on larger datasets for improved generalizability.
-
-•	Develop a user-friendly interface for clinical use.
-
-Data Sources:
-
-•	Ministry of Health and Population, Nepal
-
-•	Open Data Nepal
-
-•	ResearchGate: Age-standardized death rates of COPD in Nepal 
-
-For any inquiries, contact: rmh.awasthi@gmail.com.
-
+**Status:** Historical experimental project. Dataset provenance, model performance, clinical validity and deployment status have not been independently verified.
